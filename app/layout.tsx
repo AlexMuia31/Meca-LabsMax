@@ -24,6 +24,7 @@ export default function RootLayout({
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" />
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
+        <link rel="icon" href="/icon.png" type="image" />
         <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
         <link
