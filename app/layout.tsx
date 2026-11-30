@@ -24,10 +24,6 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://api.fontshare.com" />
-        {/* eslint-disable-next-line @next/next/no-page-custom-font */}
-        <link rel="icon" href="/icon.png" type="image" />
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-
         <link
           rel="stylesheet"
           href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@700,800&f[]=satoshi@400,500,700&display=swap"
