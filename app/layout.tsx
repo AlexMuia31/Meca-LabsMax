@@ -6,6 +6,7 @@ import InitColorSchemeScript from "@mui/material/InitColorSchemeScript";
 import theme from "./theme";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/next";
+import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
   title: "MecaLabs | Mobile and web apps people love to use",
@@ -38,6 +39,7 @@ export default function RootLayout({
           </ThemeProvider>
         </AppRouterCacheProvider>
         <Analytics />
+        <SpeedInsights />
       </body>
     </html>
   );
