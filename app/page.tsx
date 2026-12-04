@@ -32,9 +32,11 @@ export default function Home() {
       <Header />
       <main id="main">
         <Hero />
-        <Work />
-        <Services />
         <Projects />
+        <Work />
+
+        <Services />
+
         <Process />
         <Team />
         <Quote />
