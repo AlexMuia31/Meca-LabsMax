@@ -50,14 +50,11 @@ export default function Hero() {
               sx={{ alignItems: { xs: "flex-start", sm: "center" }, mb: 3 }}
             >
               <Button
-                href="#contact"
+                href="#work"
                 variant="contained"
                 size="large"
                 endIcon={<ArrowForwardRounded />}
               >
-                Book a 15-minute call
-              </Button>
-              <Button href="#work" variant="outlined" size="large">
                 See our work
               </Button>
             </Stack>

@@ -17,6 +17,8 @@ const COLS: [string, [string, string][]][] = [
       ["Web platforms", "#services"],
       ["Cloud and DevOps", "#services"],
       ["AI and data", "#services"],
+      ["Blockchain and crypto", "#services"],
+      ["Design and UX", "#services"],
     ],
   ],
   [
@@ -36,6 +38,20 @@ const COLS: [string, [string, string][]][] = [
       ["Book a call", "#contact"],
     ],
   ],
+];
+
+const SOCIALS = [
+  {
+    icon: <LinkedIn fontSize="small" />,
+    label: "LinkedIn",
+    href: "",
+  },
+  { icon: <X fontSize="small" />, label: "X", href: "https://x.com/meca_labs" },
+  {
+    icon: <GitHub fontSize="small" />,
+    label: "GitHub",
+    href: "https://github.com/MecaLabs",
+  },
 ];
 
 export default function Footer() {
@@ -72,19 +88,21 @@ export default function Footer() {
               clock.
             </Typography>
             <Box sx={{ display: "flex", gap: 1 }}>
-              {[
-                [<LinkedIn key="l" fontSize="small" />, "LinkedIn"],
-                [<X key="x" fontSize="small" />, "X"],
-                [<GitHub key="g" fontSize="small" />, "GitHub"],
-              ].map(([icon, label]) => (
+              {SOCIALS.map(({ icon, label, href }) => (
                 <IconButton
-                  key={label as string}
-                  href="#"
-                  aria-label={label as string}
+                  key={label}
+                  href={href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={label}
                   sx={{
                     border: "1px solid",
                     borderColor: "divider",
                     color: "text.primary",
+                    "&:hover": {
+                      borderColor: "primary.main",
+                      color: "primary.main",
+                    },
                   }}
                 >
                   {icon}

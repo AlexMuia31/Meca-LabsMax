@@ -44,7 +44,7 @@ const PROJECTS = [
 
 export function Projects() {
   return (
-    <Section id="projects">
+    <Section id="work">
       <SectionHead
         eyebrow="Selected work"
         title="Projects we're proud of"
