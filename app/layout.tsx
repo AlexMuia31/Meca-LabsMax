@@ -9,9 +9,20 @@ import { Analytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://meca-labs.com"),
   title: "MecaLabs | Mobile and web apps people love to use",
   description:
     "MecaLabs is a US-based product studio that designs, builds and runs mobile and web apps, with engineers on four continents.",
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    siteName: "MecaLabs",
+    title: "MecaLabs | Mobile and web apps people love to use",
+    description:
+      "US-based product studio building mobile and web apps, with engineers on four continents.",
+    url: "/",
+  },
+  twitter: { card: "summary_large_image" },
 };
 
 export const viewport: Viewport = { themeColor: "#0b0c0f" };

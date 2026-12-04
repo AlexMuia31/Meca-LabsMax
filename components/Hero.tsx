@@ -90,7 +90,7 @@ export default function Hero() {
           >
             <Image
               src="/assets/hero-blue.webp"
-              alt="A dark-mode mobile app and analytics dashboard on a phone and laptop"
+              alt="MecaLabs mobile app and analytics dashboard in dark mode on a phone and laptop"
               fill
               priority
               sizes="(max-width: 900px) 100vw, 50vw"
